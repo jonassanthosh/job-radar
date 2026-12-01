@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T10:06:23.055Z",
+  "updatedAt": "2026-12-01T17:40:18.024Z",
   "jobs": [
     {
       "id": "gh-gitlab-8692874002",
@@ -32,8 +32,8 @@
       },
       "postedAt": "2026-08-18T09:16:27.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -184,8 +184,8 @@
       },
       "postedAt": "2026-10-28T08:28:45.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -333,8 +333,8 @@
       },
       "postedAt": "2026-10-26T14:29:18.961Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -479,8 +479,8 @@
       },
       "postedAt": "2026-09-23T13:58:42.792Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -612,8 +612,8 @@
       },
       "postedAt": "2026-11-07T14:24:51.000Z",
       "firstSeenAt": "2026-11-08T07:37:37.045Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-25T10:00:24.873Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -772,8 +772,8 @@
       },
       "postedAt": "2026-11-06T15:25:28.875Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-07T07:27:09.675Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -927,8 +927,8 @@
       },
       "postedAt": "2026-10-14T16:28:22.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1075,8 +1075,8 @@
       },
       "postedAt": "2025-03-20T18:51:09.252Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1214,8 +1214,8 @@
       },
       "postedAt": "2026-07-31T19:04:49.027Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1362,8 +1362,8 @@
       },
       "postedAt": "2025-12-17T21:46:32.608Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1499,8 +1499,8 @@
       },
       "postedAt": "2025-02-05T16:40:51.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1642,8 +1642,8 @@
       },
       "postedAt": "2026-05-29T21:09:34.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1749,6 +1749,158 @@
       ]
     },
     {
+      "id": "gh-chainguard-4728275006",
+      "keys": {
+        "ats": "greenhouse",
+        "board": "chainguard",
+        "atsId": "4728275006",
+        "canonicalUrl": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
+        "reqId": "POS-002072"
+      },
+      "company": "Chainguard",
+      "companyInfo": {
+        "hq": null,
+        "international": null,
+        "source": null
+      },
+      "title": "Technical Support Engineer",
+      "normalizedTitle": "technical support engineer",
+      "jobFamily": "technical_support",
+      "employmentType": null,
+      "location": {
+        "raw": "India - Remote | Remote - India",
+        "remoteType": "remote",
+        "region": "India",
+        "india": "eligible",
+        "evidence": "India - Remote | Remote - India",
+        "evidenceSource": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
+        "reason": "Official location lists India and the role is remote"
+      },
+      "postedAt": "2026-11-10T20:12:39.000Z",
+      "firstSeenAt": "2026-11-11T07:55:21.735Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
+      "lastModifiedAt": "2026-12-01T17:40:18.024Z",
+      "status": "active",
+      "consecutiveFailures": 0,
+      "descriptionFingerprint": "afe5c774a64d35f5",
+      "techStack": [
+        "Python / scripting",
+        "GCP / cloud",
+        "Logs / observability",
+        "Debugging / RCA",
+        "AI / LLM support automation",
+        "Git / CI",
+        "Technical documentation",
+        "Kubernetes",
+        "Terraform / IaC",
+        "Spark / data engineering"
+      ],
+      "yearsRequired": 3,
+      "compensation": {
+        "status": "unverified",
+        "currency": null,
+        "interval": null,
+        "min": null,
+        "max": null,
+        "annualMin": null,
+        "annualMax": null,
+        "inrMin": null,
+        "inrMax": null,
+        "fxRate": null,
+        "fxDate": null,
+        "components": {
+          "base": null,
+          "bonus": null,
+          "equity": null
+        },
+        "applicability": "unspecified",
+        "confidence": "none",
+        "evidence": null,
+        "sourceUrl": null,
+        "display": "Not disclosed — verify with recruiter"
+      },
+      "fit": {
+        "score": 71,
+        "category": "possible",
+        "breakdown": {
+          "technical": 16,
+          "devSupport": 16,
+          "experience": 20,
+          "industry": 9,
+          "customerFacing": 10
+        },
+        "matchedSkills": [
+          "Debugging / RCA",
+          "Logs / observability",
+          "AI / LLM support automation",
+          "Python / scripting",
+          "GCP / cloud",
+          "Git / CI",
+          "Technical documentation"
+        ],
+        "strongestMatch": [
+          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
+          "Root-caused production incidents from logs and traces",
+          "Built and deployed a LangChain RAG support agent resolving ~75–80% of 40–50 daily inquiries"
+        ],
+        "missing": [
+          "Kubernetes",
+          "Terraform / IaC",
+          "Spark / data engineering"
+        ],
+        "concerns": [
+          "Shift / weekend / 24x7 coverage",
+          "On-call rotation"
+        ],
+        "whyFit": "Names 7 of your core skills (Debugging / RCA, Logs / observability, AI / LLM support automation, Python / scripting, GCP / cloud) and the work centres on: Investigates production issues with logs, traces, SQL or code; Reproduces bugs and works with product engineering; Resolves complex L2/L3 escalations.",
+        "worthApplying": "Domain overlap: Developer platform / devtools. Lead with: Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering."
+      },
+      "feed": "excluded",
+      "feedReasons": [
+        "Pay unverified and fit 71 below review threshold 75"
+      ],
+      "officialUrl": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
+      "applyUrl": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
+      "discoverySources": [
+        "greenhouse:chainguard"
+      ],
+      "contacts": [],
+      "contactSearchLinks": [
+        {
+          "label": "Support / developer-support leaders",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Chainguard%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
+        },
+        {
+          "label": "Technical recruiters",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Chainguard%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
+        },
+        {
+          "label": "Company team / about page",
+          "url": "https://www.google.com/search?q=%22Chainguard%22%20team%20OR%20leadership%20%22support%22"
+        }
+      ],
+      "notes": [],
+      "suppressed": false,
+      "repostOf": null,
+      "history": [
+        {
+          "at": "2026-11-11T07:55:21.735Z",
+          "type": "created",
+          "from": null,
+          "to": "active",
+          "reason": "Discovered on greenhouse:chainguard"
+        },
+        {
+          "at": "2026-12-01T17:40:18.024Z",
+          "type": "description",
+          "from": "e6f288ee687d5287",
+          "to": "afe5c774a64d35f5",
+          "reason": "Job description changed"
+        }
+      ]
+    },
+    {
       "id": "gh-twilio-8028473",
       "keys": {
         "ats": "greenhouse",
@@ -1778,8 +1930,8 @@
       },
       "postedAt": "2026-11-05T14:57:26.000Z",
       "firstSeenAt": "2026-11-06T08:07:50.620Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-06T08:07:50.620Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1909,8 +2061,8 @@
       },
       "postedAt": "2025-02-05T16:31:17.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2053,8 +2205,8 @@
       },
       "postedAt": "2026-01-07T08:41:18.000Z",
       "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-11T07:55:21.735Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2197,8 +2349,8 @@
       },
       "postedAt": "2026-09-23T13:59:26.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-06T08:07:50.620Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2334,8 +2486,8 @@
       },
       "postedAt": "2026-11-27T08:26:30.000Z",
       "firstSeenAt": "2026-11-27T09:51:07.477Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-27T09:51:07.477Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2464,8 +2616,8 @@
       },
       "postedAt": "2025-07-14T16:50:15.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2603,8 +2755,8 @@
       },
       "postedAt": "2020-11-19T19:48:12.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2742,8 +2894,8 @@
       },
       "postedAt": "2025-02-10T09:37:24.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2859,147 +3011,6 @@
       ]
     },
     {
-      "id": "gh-chainguard-4728275006",
-      "keys": {
-        "ats": "greenhouse",
-        "board": "chainguard",
-        "atsId": "4728275006",
-        "canonicalUrl": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
-        "reqId": "POS-002072"
-      },
-      "company": "Chainguard",
-      "companyInfo": {
-        "hq": null,
-        "international": null,
-        "source": null
-      },
-      "title": "Technical Support Engineer",
-      "normalizedTitle": "technical support engineer",
-      "jobFamily": "technical_support",
-      "employmentType": null,
-      "location": {
-        "raw": "India - Remote | Remote - India",
-        "remoteType": "remote",
-        "region": "India",
-        "india": "eligible",
-        "evidence": "India - Remote | Remote - India",
-        "evidenceSource": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
-        "reason": "Official location lists India and the role is remote"
-      },
-      "postedAt": "2026-11-10T20:12:39.000Z",
-      "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
-      "lastModifiedAt": "2026-11-11T07:55:21.735Z",
-      "status": "active",
-      "consecutiveFailures": 0,
-      "descriptionFingerprint": "e6f288ee687d5287",
-      "techStack": [
-        "GCP / cloud",
-        "Debugging / RCA",
-        "AI / LLM support automation",
-        "Git / CI",
-        "Technical documentation",
-        "Kubernetes",
-        "Terraform / IaC",
-        "Spark / data engineering"
-      ],
-      "yearsRequired": 3,
-      "compensation": {
-        "status": "unverified",
-        "currency": null,
-        "interval": null,
-        "min": null,
-        "max": null,
-        "annualMin": null,
-        "annualMax": null,
-        "inrMin": null,
-        "inrMax": null,
-        "fxRate": null,
-        "fxDate": null,
-        "components": {
-          "base": null,
-          "bonus": null,
-          "equity": null
-        },
-        "applicability": "unspecified",
-        "confidence": "none",
-        "evidence": null,
-        "sourceUrl": null,
-        "display": "Not disclosed — verify with recruiter"
-      },
-      "fit": {
-        "score": 62,
-        "category": "exclude",
-        "breakdown": {
-          "technical": 10,
-          "devSupport": 13,
-          "experience": 20,
-          "industry": 9,
-          "customerFacing": 10
-        },
-        "matchedSkills": [
-          "Debugging / RCA",
-          "AI / LLM support automation",
-          "GCP / cloud",
-          "Git / CI",
-          "Technical documentation"
-        ],
-        "strongestMatch": [
-          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
-          "Built and deployed a LangChain RAG support agent resolving ~75–80% of 40–50 daily inquiries",
-          "Worked across GCP/Firebase production infrastructure"
-        ],
-        "missing": [
-          "Kubernetes",
-          "Terraform / IaC",
-          "Spark / data engineering"
-        ],
-        "concerns": [
-          "Shift / weekend / 24x7 coverage",
-          "On-call rotation"
-        ],
-        "whyFit": "Names 5 of your core skills (Debugging / RCA, AI / LLM support automation, GCP / cloud, Git / CI, Technical documentation) and the work centres on: Reproduces bugs and works with product engineering; Resolves complex L2/L3 escalations.",
-        "worthApplying": "Domain overlap: Developer platform / devtools. Lead with: Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering."
-      },
-      "feed": "excluded",
-      "feedReasons": [
-        "Fit score 62 < 70"
-      ],
-      "officialUrl": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
-      "applyUrl": "https://job-boards.greenhouse.io/chainguard/jobs/4728275006",
-      "discoverySources": [
-        "greenhouse:chainguard"
-      ],
-      "contacts": [],
-      "contactSearchLinks": [
-        {
-          "label": "Support / developer-support leaders",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Chainguard%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
-        },
-        {
-          "label": "Technical recruiters",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Chainguard%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
-        },
-        {
-          "label": "Company team / about page",
-          "url": "https://www.google.com/search?q=%22Chainguard%22%20team%20OR%20leadership%20%22support%22"
-        }
-      ],
-      "notes": [],
-      "suppressed": false,
-      "repostOf": null,
-      "history": [
-        {
-          "at": "2026-11-11T07:55:21.735Z",
-          "type": "created",
-          "from": null,
-          "to": "active",
-          "reason": "Discovered on greenhouse:chainguard"
-        }
-      ]
-    },
-    {
       "id": "gh-databricks-7845334002",
       "keys": {
         "ats": "greenhouse",
@@ -3029,8 +3040,8 @@
       },
       "postedAt": "2025-03-08T05:19:50.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3175,8 +3186,8 @@
       },
       "postedAt": "2026-11-16T05:59:50.000Z",
       "firstSeenAt": "2026-11-16T08:11:01.229Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-16T08:11:01.229Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3304,8 +3315,8 @@
       },
       "postedAt": "2026-11-02T15:48:03.000Z",
       "firstSeenAt": "2026-11-03T08:09:06.754Z",
-      "lastCheckedAt": "2026-11-30T10:06:23.055Z",
-      "lastVerifiedAt": "2026-11-30T10:06:23.055Z",
+      "lastCheckedAt": "2026-12-01T17:40:18.024Z",
+      "lastVerifiedAt": "2026-12-01T17:40:18.024Z",
       "lastModifiedAt": "2026-11-12T08:33:49.337Z",
       "status": "active",
       "consecutiveFailures": 0,
