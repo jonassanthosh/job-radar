@@ -1345,6 +1345,41 @@
       },
       "fxDate": "2026-12-07",
       "nextScheduledAt": "2026-12-09T01:30:00.000Z"
+    },
+    {
+      "id": "2026-12-09T13:04:15.005Z",
+      "mode": "incremental",
+      "startedAt": "2026-12-09T13:04:15.005Z",
+      "finishedAt": "2026-12-09T13:04:42.402Z",
+      "ok": true,
+      "boardsScanned": 51,
+      "boardsFailed": 1,
+      "postingsExamined": 8105,
+      "candidatesAfterTitleFilter": 192,
+      "newJobs": 0,
+      "newQualified": 0,
+      "updatedJobs": 0,
+      "closedJobs": 2,
+      "reopenedJobs": 0,
+      "verificationFailed": 0,
+      "duplicatesDiscarded": 0,
+      "suppressedByImport": 0,
+      "newBoardsDiscovered": 0,
+      "sourceFailures": [
+        {
+          "source": "workday:adobe",
+          "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+        }
+      ],
+      "agentLeads": {
+        "considered": 0,
+        "newBoards": 0,
+        "published": 0,
+        "rejected": [],
+        "unsupported": []
+      },
+      "fxDate": "2026-12-08",
+      "nextScheduledAt": "2026-12-10T01:30:00.000Z"
     }
   ]
 }

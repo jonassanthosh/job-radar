@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:59:38.523Z",
+  "updatedAt": "2026-12-09T13:04:15.005Z",
   "jobs": [
     {
       "id": "gh-twilio-8414242",
@@ -32,8 +32,8 @@
       },
       "postedAt": "2026-12-02T01:50:39.000Z",
       "firstSeenAt": "2026-12-02T22:56:53.325Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-12-08T11:59:38.523Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -191,8 +191,8 @@
       },
       "postedAt": "2026-08-18T09:16:27.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -343,8 +343,8 @@
       },
       "postedAt": "2026-10-28T08:28:45.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -463,145 +463,6 @@
       ]
     },
     {
-      "id": "gh-twilio-8437972",
-      "keys": {
-        "ats": "greenhouse",
-        "board": "twilio",
-        "atsId": "8437972",
-        "canonicalUrl": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
-        "reqId": "51678"
-      },
-      "company": "Twilio",
-      "companyInfo": {
-        "hq": null,
-        "international": null,
-        "source": null
-      },
-      "title": "Technical Support Engineer 2",
-      "normalizedTitle": "technical support engineer 2",
-      "jobFamily": "technical_support",
-      "employmentType": null,
-      "location": {
-        "raw": "Remote - India | Remote - India",
-        "remoteType": "remote",
-        "region": "India",
-        "india": "eligible",
-        "evidence": "Remote - India | Remote - India",
-        "evidenceSource": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
-        "reason": "Official location lists India and the role is remote"
-      },
-      "postedAt": "2026-12-04T05:53:49.000Z",
-      "firstSeenAt": "2026-12-05T09:23:58.854Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
-      "lastModifiedAt": "2026-12-08T11:59:38.523Z",
-      "status": "active",
-      "consecutiveFailures": 0,
-      "descriptionFingerprint": "ecfdf7020250d28a",
-      "techStack": [
-        "REST APIs",
-        "Logs / observability",
-        "Debugging / RCA",
-        "AI / LLM support automation"
-      ],
-      "yearsRequired": 3,
-      "compensation": {
-        "status": "unverified",
-        "currency": null,
-        "interval": null,
-        "min": null,
-        "max": null,
-        "annualMin": null,
-        "annualMax": null,
-        "inrMin": null,
-        "inrMax": null,
-        "fxRate": null,
-        "fxDate": null,
-        "components": {
-          "base": null,
-          "bonus": null,
-          "equity": null
-        },
-        "applicability": "unspecified",
-        "confidence": "none",
-        "evidence": null,
-        "sourceUrl": null,
-        "display": "Not disclosed — verify with recruiter"
-      },
-      "fit": {
-        "score": 75,
-        "category": "possible",
-        "breakdown": {
-          "technical": 20,
-          "devSupport": 21,
-          "experience": 20,
-          "industry": 6,
-          "customerFacing": 8
-        },
-        "matchedSkills": [
-          "REST APIs",
-          "Debugging / RCA",
-          "Logs / observability",
-          "AI / LLM support automation"
-        ],
-        "strongestMatch": [
-          "Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API",
-          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
-          "Root-caused production incidents from logs and traces"
-        ],
-        "missing": [],
-        "concerns": [
-          "Shift / weekend / 24x7 coverage",
-          "On-call rotation"
-        ],
-        "whyFit": "Names 4 of your core skills (REST APIs, Debugging / RCA, Logs / observability, AI / LLM support automation) and the work centres on: Supports developers on a SaaS / developer platform; Debugs APIs, SDKs, webhooks, integrations or auth; Investigates production issues with logs, traces, SQL or code.",
-        "worthApplying": "Domain overlap: API / integrations. Lead with: Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API."
-      },
-      "feed": "review",
-      "feedReasons": [
-        "India-eligible; pay not disclosed for India — verify with recruiter"
-      ],
-      "officialUrl": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
-      "discoverySources": [
-        "greenhouse:twilio"
-      ],
-      "contacts": [],
-      "contactSearchLinks": [
-        {
-          "label": "Support / developer-support leaders",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Twilio%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
-        },
-        {
-          "label": "Technical recruiters",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Twilio%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
-        },
-        {
-          "label": "Company team / about page",
-          "url": "https://www.google.com/search?q=%22Twilio%22%20team%20OR%20leadership%20%22support%22"
-        }
-      ],
-      "notes": [],
-      "suppressed": false,
-      "repostOf": null,
-      "history": [
-        {
-          "at": "2026-12-05T09:23:58.854Z",
-          "type": "created",
-          "from": null,
-          "to": "active",
-          "reason": "Discovered on greenhouse:twilio"
-        },
-        {
-          "at": "2026-12-08T11:59:38.523Z",
-          "type": "description",
-          "from": "946456d3c3cba8da",
-          "to": "ecfdf7020250d28a",
-          "reason": "Job description changed"
-        }
-      ]
-    },
-    {
       "id": "ab-supabase-ee4f1860bed4",
       "keys": {
         "ats": "ashby",
@@ -631,8 +492,8 @@
       },
       "postedAt": "2026-10-26T14:29:18.961Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -777,8 +638,8 @@
       },
       "postedAt": "2026-09-23T13:58:42.792Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -881,166 +742,6 @@
       ]
     },
     {
-      "id": "gh-elastic-8362973",
-      "keys": {
-        "ats": "greenhouse",
-        "board": "elastic",
-        "atsId": "8362973",
-        "canonicalUrl": "https://job-boards.greenhouse.io/elastic/jobs/8362973",
-        "reqId": "R12674"
-      },
-      "company": "Elastic",
-      "companyInfo": {
-        "hq": null,
-        "international": null,
-        "source": null
-      },
-      "title": "Senior Support Engineer",
-      "normalizedTitle": "senior support engineer",
-      "jobFamily": "technical_support",
-      "employmentType": null,
-      "location": {
-        "raw": "Bangalore, India | India",
-        "remoteType": "unknown",
-        "region": "India",
-        "india": "verification_required",
-        "evidence": "Bangalore, India | India",
-        "evidenceSource": "https://jobs.elastic.co/jobs?gh_jid=8362973&gh_jid=8362973",
-        "reason": "India location listed, but the posting does not say the role is remote"
-      },
-      "postedAt": "2026-11-07T14:24:51.000Z",
-      "firstSeenAt": "2026-11-08T07:37:37.045Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
-      "lastModifiedAt": "2026-11-25T10:00:24.873Z",
-      "status": "active",
-      "consecutiveFailures": 0,
-      "descriptionFingerprint": "09d9031da501f0a8",
-      "techStack": [
-        "REST APIs",
-        "OAuth / authentication",
-        "SQL / databases",
-        "JavaScript / TypeScript",
-        "Python / scripting",
-        "GCP / cloud",
-        "Logs / observability",
-        "Debugging / RCA",
-        "AI / LLM support automation",
-        "Technical documentation",
-        "Kubernetes",
-        "Java / JVM",
-        "Networking (TCP/IP, DNS, TLS)",
-        "Salesforce"
-      ],
-      "yearsRequired": 5,
-      "compensation": {
-        "status": "unverified",
-        "currency": null,
-        "interval": null,
-        "min": null,
-        "max": null,
-        "annualMin": null,
-        "annualMax": null,
-        "inrMin": null,
-        "inrMax": null,
-        "fxRate": null,
-        "fxDate": null,
-        "components": {
-          "base": null,
-          "bonus": null,
-          "equity": null
-        },
-        "applicability": "unspecified",
-        "confidence": "none",
-        "evidence": null,
-        "sourceUrl": null,
-        "display": "Not disclosed — verify with recruiter"
-      },
-      "fit": {
-        "score": 85,
-        "category": "strong",
-        "breakdown": {
-          "technical": 24,
-          "devSupport": 16,
-          "experience": 20,
-          "industry": 15,
-          "customerFacing": 10
-        },
-        "matchedSkills": [
-          "REST APIs",
-          "OAuth / authentication",
-          "JavaScript / TypeScript",
-          "Debugging / RCA",
-          "SQL / databases",
-          "Logs / observability",
-          "AI / LLM support automation",
-          "Python / scripting",
-          "GCP / cloud",
-          "Technical documentation"
-        ],
-        "strongestMatch": [
-          "Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API",
-          "Resolved OAuth and authentication failures across Firebase/Supabase auth in 11,700+ support cases",
-          "Senior React/TypeScript developer before moving into support engineering"
-        ],
-        "missing": [
-          "Kubernetes",
-          "Java / JVM",
-          "Networking (TCP/IP, DNS, TLS)",
-          "Salesforce"
-        ],
-        "concerns": [
-          "Shift / weekend / 24x7 coverage",
-          "On-call rotation"
-        ],
-        "whyFit": "Names 10 of your core skills (REST APIs, OAuth / authentication, JavaScript / TypeScript, Debugging / RCA, SQL / databases) and the work centres on: Supports developers on a SaaS / developer platform; Debugs APIs, SDKs, webhooks, integrations or auth; Resolves complex L2/L3 escalations.",
-        "worthApplying": "Senior-level title fits your escalation and mentoring experience. Domain overlap: AI platform, Cloud / infrastructure SaaS. Lead with: Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API."
-      },
-      "feed": "location_check",
-      "feedReasons": [
-        "India location listed, but the posting does not say the role is remote"
-      ],
-      "officialUrl": "https://jobs.elastic.co/jobs?gh_jid=8362973&gh_jid=8362973",
-      "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8362973&gh_jid=8362973",
-      "discoverySources": [
-        "greenhouse:elastic"
-      ],
-      "contacts": [],
-      "contactSearchLinks": [
-        {
-          "label": "Support / developer-support leaders",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Elastic%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
-        },
-        {
-          "label": "Technical recruiters",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Elastic%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
-        },
-        {
-          "label": "Company team / about page",
-          "url": "https://www.google.com/search?q=%22Elastic%22%20team%20OR%20leadership%20%22support%22"
-        }
-      ],
-      "notes": [],
-      "suppressed": false,
-      "repostOf": null,
-      "history": [
-        {
-          "at": "2026-11-08T07:37:37.045Z",
-          "type": "created",
-          "from": null,
-          "to": "active",
-          "reason": "Discovered on greenhouse:elastic"
-        },
-        {
-          "at": "2026-11-25T10:00:24.873Z",
-          "type": "description",
-          "from": "e84a479751cbec6e",
-          "to": "09d9031da501f0a8",
-          "reason": "Job description changed"
-        }
-      ]
-    },
-    {
       "id": "ab-posthog-0c3c0ae6970d",
       "keys": {
         "ats": "ashby",
@@ -1070,8 +771,8 @@
       },
       "postedAt": "2026-11-06T15:25:28.875Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-07T07:27:09.675Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1225,8 +926,8 @@
       },
       "postedAt": "2026-10-14T16:28:22.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1373,8 +1074,8 @@
       },
       "postedAt": "2025-03-20T18:51:09.252Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1512,8 +1213,8 @@
       },
       "postedAt": "2026-07-31T19:04:49.027Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1660,8 +1361,8 @@
       },
       "postedAt": "2025-12-17T21:46:32.608Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1797,8 +1498,8 @@
       },
       "postedAt": "2025-02-05T16:40:51.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1940,8 +1641,8 @@
       },
       "postedAt": "2026-05-29T21:09:34.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2076,8 +1777,8 @@
       },
       "postedAt": "2026-11-10T20:12:39.000Z",
       "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-12-02T22:56:53.325Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2235,8 +1936,8 @@
       },
       "postedAt": "2026-11-05T14:57:26.000Z",
       "firstSeenAt": "2026-11-06T08:07:50.620Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-06T08:07:50.620Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2366,8 +2067,8 @@
       },
       "postedAt": "2025-02-05T16:31:17.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2510,8 +2211,8 @@
       },
       "postedAt": "2026-01-07T08:41:18.000Z",
       "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-11T07:55:21.735Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2654,8 +2355,8 @@
       },
       "postedAt": "2025-07-14T16:50:15.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2793,8 +2494,8 @@
       },
       "postedAt": "2020-11-19T19:48:12.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2932,8 +2633,8 @@
       },
       "postedAt": "2025-02-10T09:37:24.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3078,8 +2779,8 @@
       },
       "postedAt": "2025-03-08T05:19:50.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3224,8 +2925,8 @@
       },
       "postedAt": "2026-11-02T15:48:03.000Z",
       "firstSeenAt": "2026-11-03T08:09:06.754Z",
-      "lastCheckedAt": "2026-12-08T11:59:38.523Z",
-      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-09T13:04:15.005Z",
       "lastModifiedAt": "2026-11-12T08:33:49.337Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3337,6 +3038,319 @@
           "from": "Seoul, South Korea | Bengaluru, India [verification_required]",
           "to": "Seoul, South Korea | Seoul, South Korea [ineligible]",
           "reason": "Location / eligibility changed"
+        }
+      ]
+    },
+    {
+      "id": "gh-twilio-8437972",
+      "keys": {
+        "ats": "greenhouse",
+        "board": "twilio",
+        "atsId": "8437972",
+        "canonicalUrl": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+        "reqId": "51678"
+      },
+      "company": "Twilio",
+      "companyInfo": {
+        "hq": null,
+        "international": null,
+        "source": null
+      },
+      "title": "Technical Support Engineer 2",
+      "normalizedTitle": "technical support engineer 2",
+      "jobFamily": "technical_support",
+      "employmentType": null,
+      "location": {
+        "raw": "Remote - India | Remote - India",
+        "remoteType": "remote",
+        "region": "India",
+        "india": "eligible",
+        "evidence": "Remote - India | Remote - India",
+        "evidenceSource": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+        "reason": "Official location lists India and the role is remote"
+      },
+      "postedAt": "2026-12-04T05:53:49.000Z",
+      "firstSeenAt": "2026-12-05T09:23:58.854Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastModifiedAt": "2026-12-09T13:04:15.005Z",
+      "status": "closed",
+      "consecutiveFailures": 0,
+      "descriptionFingerprint": "ecfdf7020250d28a",
+      "techStack": [
+        "REST APIs",
+        "Logs / observability",
+        "Debugging / RCA",
+        "AI / LLM support automation"
+      ],
+      "yearsRequired": 3,
+      "compensation": {
+        "status": "unverified",
+        "currency": null,
+        "interval": null,
+        "min": null,
+        "max": null,
+        "annualMin": null,
+        "annualMax": null,
+        "inrMin": null,
+        "inrMax": null,
+        "fxRate": null,
+        "fxDate": null,
+        "components": {
+          "base": null,
+          "bonus": null,
+          "equity": null
+        },
+        "applicability": "unspecified",
+        "confidence": "none",
+        "evidence": null,
+        "sourceUrl": null,
+        "display": "Not disclosed — verify with recruiter"
+      },
+      "fit": {
+        "score": 75,
+        "category": "possible",
+        "breakdown": {
+          "technical": 20,
+          "devSupport": 21,
+          "experience": 20,
+          "industry": 6,
+          "customerFacing": 8
+        },
+        "matchedSkills": [
+          "REST APIs",
+          "Debugging / RCA",
+          "Logs / observability",
+          "AI / LLM support automation"
+        ],
+        "strongestMatch": [
+          "Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API",
+          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
+          "Root-caused production incidents from logs and traces"
+        ],
+        "missing": [],
+        "concerns": [
+          "Shift / weekend / 24x7 coverage",
+          "On-call rotation"
+        ],
+        "whyFit": "Names 4 of your core skills (REST APIs, Debugging / RCA, Logs / observability, AI / LLM support automation) and the work centres on: Supports developers on a SaaS / developer platform; Debugs APIs, SDKs, webhooks, integrations or auth; Investigates production issues with logs, traces, SQL or code.",
+        "worthApplying": "Domain overlap: API / integrations. Lead with: Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API."
+      },
+      "feed": "review",
+      "feedReasons": [
+        "India-eligible; pay not disclosed for India — verify with recruiter"
+      ],
+      "officialUrl": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+      "discoverySources": [
+        "greenhouse:twilio"
+      ],
+      "contacts": [],
+      "contactSearchLinks": [
+        {
+          "label": "Support / developer-support leaders",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Twilio%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
+        },
+        {
+          "label": "Technical recruiters",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Twilio%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
+        },
+        {
+          "label": "Company team / about page",
+          "url": "https://www.google.com/search?q=%22Twilio%22%20team%20OR%20leadership%20%22support%22"
+        }
+      ],
+      "notes": [],
+      "suppressed": false,
+      "repostOf": null,
+      "history": [
+        {
+          "at": "2026-12-05T09:23:58.854Z",
+          "type": "created",
+          "from": null,
+          "to": "active",
+          "reason": "Discovered on greenhouse:twilio"
+        },
+        {
+          "at": "2026-12-08T11:59:38.523Z",
+          "type": "description",
+          "from": "946456d3c3cba8da",
+          "to": "ecfdf7020250d28a",
+          "reason": "Job description changed"
+        },
+        {
+          "at": "2026-12-09T13:04:15.005Z",
+          "type": "status",
+          "from": "active",
+          "to": "closed",
+          "reason": "No longer listed on the official job board"
+        }
+      ]
+    },
+    {
+      "id": "gh-elastic-8362973",
+      "keys": {
+        "ats": "greenhouse",
+        "board": "elastic",
+        "atsId": "8362973",
+        "canonicalUrl": "https://job-boards.greenhouse.io/elastic/jobs/8362973",
+        "reqId": "R12674"
+      },
+      "company": "Elastic",
+      "companyInfo": {
+        "hq": null,
+        "international": null,
+        "source": null
+      },
+      "title": "Senior Support Engineer",
+      "normalizedTitle": "senior support engineer",
+      "jobFamily": "technical_support",
+      "employmentType": null,
+      "location": {
+        "raw": "Bangalore, India | India",
+        "remoteType": "unknown",
+        "region": "India",
+        "india": "verification_required",
+        "evidence": "Bangalore, India | India",
+        "evidenceSource": "https://jobs.elastic.co/jobs?gh_jid=8362973&gh_jid=8362973",
+        "reason": "India location listed, but the posting does not say the role is remote"
+      },
+      "postedAt": "2026-11-07T14:24:51.000Z",
+      "firstSeenAt": "2026-11-08T07:37:37.045Z",
+      "lastCheckedAt": "2026-12-09T13:04:15.005Z",
+      "lastVerifiedAt": "2026-12-08T11:59:38.523Z",
+      "lastModifiedAt": "2026-12-09T13:04:15.005Z",
+      "status": "closed",
+      "consecutiveFailures": 0,
+      "descriptionFingerprint": "09d9031da501f0a8",
+      "techStack": [
+        "REST APIs",
+        "OAuth / authentication",
+        "SQL / databases",
+        "JavaScript / TypeScript",
+        "Python / scripting",
+        "GCP / cloud",
+        "Logs / observability",
+        "Debugging / RCA",
+        "AI / LLM support automation",
+        "Technical documentation",
+        "Kubernetes",
+        "Java / JVM",
+        "Networking (TCP/IP, DNS, TLS)",
+        "Salesforce"
+      ],
+      "yearsRequired": 5,
+      "compensation": {
+        "status": "unverified",
+        "currency": null,
+        "interval": null,
+        "min": null,
+        "max": null,
+        "annualMin": null,
+        "annualMax": null,
+        "inrMin": null,
+        "inrMax": null,
+        "fxRate": null,
+        "fxDate": null,
+        "components": {
+          "base": null,
+          "bonus": null,
+          "equity": null
+        },
+        "applicability": "unspecified",
+        "confidence": "none",
+        "evidence": null,
+        "sourceUrl": null,
+        "display": "Not disclosed — verify with recruiter"
+      },
+      "fit": {
+        "score": 85,
+        "category": "strong",
+        "breakdown": {
+          "technical": 24,
+          "devSupport": 16,
+          "experience": 20,
+          "industry": 15,
+          "customerFacing": 10
+        },
+        "matchedSkills": [
+          "REST APIs",
+          "OAuth / authentication",
+          "JavaScript / TypeScript",
+          "Debugging / RCA",
+          "SQL / databases",
+          "Logs / observability",
+          "AI / LLM support automation",
+          "Python / scripting",
+          "GCP / cloud",
+          "Technical documentation"
+        ],
+        "strongestMatch": [
+          "Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API",
+          "Resolved OAuth and authentication failures across Firebase/Supabase auth in 11,700+ support cases",
+          "Senior React/TypeScript developer before moving into support engineering"
+        ],
+        "missing": [
+          "Kubernetes",
+          "Java / JVM",
+          "Networking (TCP/IP, DNS, TLS)",
+          "Salesforce"
+        ],
+        "concerns": [
+          "Shift / weekend / 24x7 coverage",
+          "On-call rotation"
+        ],
+        "whyFit": "Names 10 of your core skills (REST APIs, OAuth / authentication, JavaScript / TypeScript, Debugging / RCA, SQL / databases) and the work centres on: Supports developers on a SaaS / developer platform; Debugs APIs, SDKs, webhooks, integrations or auth; Resolves complex L2/L3 escalations.",
+        "worthApplying": "Senior-level title fits your escalation and mentoring experience. Domain overlap: AI platform, Cloud / infrastructure SaaS. Lead with: Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API."
+      },
+      "feed": "location_check",
+      "feedReasons": [
+        "India location listed, but the posting does not say the role is remote"
+      ],
+      "officialUrl": "https://jobs.elastic.co/jobs?gh_jid=8362973&gh_jid=8362973",
+      "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8362973&gh_jid=8362973",
+      "discoverySources": [
+        "greenhouse:elastic"
+      ],
+      "contacts": [],
+      "contactSearchLinks": [
+        {
+          "label": "Support / developer-support leaders",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Elastic%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
+        },
+        {
+          "label": "Technical recruiters",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Elastic%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
+        },
+        {
+          "label": "Company team / about page",
+          "url": "https://www.google.com/search?q=%22Elastic%22%20team%20OR%20leadership%20%22support%22"
+        }
+      ],
+      "notes": [],
+      "suppressed": false,
+      "repostOf": null,
+      "history": [
+        {
+          "at": "2026-11-08T07:37:37.045Z",
+          "type": "created",
+          "from": null,
+          "to": "active",
+          "reason": "Discovered on greenhouse:elastic"
+        },
+        {
+          "at": "2026-11-25T10:00:24.873Z",
+          "type": "description",
+          "from": "e84a479751cbec6e",
+          "to": "09d9031da501f0a8",
+          "reason": "Job description changed"
+        },
+        {
+          "at": "2026-12-09T13:04:15.005Z",
+          "type": "status",
+          "from": "active",
+          "to": "closed",
+          "reason": "No longer listed on the official job board"
         }
       ]
     },
