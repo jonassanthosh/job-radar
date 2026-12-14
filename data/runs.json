@@ -1520,6 +1520,36 @@
       },
       "fxDate": "2026-12-11",
       "nextScheduledAt": "2026-12-14T01:30:00.000Z"
+    },
+    {
+      "id": "2026-12-14T15:57:33.447Z",
+      "mode": "incremental",
+      "startedAt": "2026-12-14T15:57:33.447Z",
+      "finishedAt": "2026-12-14T15:58:01.748Z",
+      "ok": true,
+      "boardsScanned": 53,
+      "boardsFailed": 0,
+      "postingsExamined": 8240,
+      "candidatesAfterTitleFilter": 197,
+      "newJobs": 2,
+      "newQualified": 2,
+      "updatedJobs": 0,
+      "closedJobs": 1,
+      "reopenedJobs": 0,
+      "verificationFailed": 0,
+      "duplicatesDiscarded": 0,
+      "suppressedByImport": 0,
+      "newBoardsDiscovered": 0,
+      "sourceFailures": [],
+      "agentLeads": {
+        "considered": 0,
+        "newBoards": 0,
+        "published": 0,
+        "rejected": [],
+        "unsupported": []
+      },
+      "fxDate": "2026-12-14",
+      "nextScheduledAt": "2026-12-15T01:30:00.000Z"
     }
   ]
 }
