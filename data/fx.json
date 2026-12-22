@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "base": "INR",
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ECB reference rates via frankfurter.dev",
   "rates": {
-    "AUD": 59.7122,
-    "CAD": 63.9427,
-    "CHF": 106.3276,
-    "EUR": 98.8142,
-    "GBP": 118.1265,
+    "AUD": 59.8838,
+    "CAD": 64.0985,
+    "CHF": 106.6189,
+    "EUR": 98.912,
+    "GBP": 118.1112,
     "JPY": 0.5716,
-    "SGD": 70.917,
-    "USD": 92.3105
+    "SGD": 70.9824,
+    "USD": 92.3788
   }
 }
