@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T07:41:43.417Z",
+  "updatedAt": "2026-12-23T07:30:28.192Z",
   "jobs": [
     {
       "id": "ab-certifyos-30b2e837604a",
@@ -32,8 +32,8 @@
       },
       "postedAt": "2026-12-03T07:23:16.748Z",
       "firstSeenAt": "2026-12-11T16:44:05.139Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-12-11T16:44:05.139Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -171,8 +171,8 @@
       },
       "postedAt": "2026-12-02T01:50:39.000Z",
       "firstSeenAt": "2026-12-02T22:56:53.325Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-12-08T11:59:38.523Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -330,8 +330,8 @@
       },
       "postedAt": "2026-12-14T14:39:19.000Z",
       "firstSeenAt": "2026-12-14T15:57:33.447Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-12-14T15:57:33.447Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -482,8 +482,8 @@
       },
       "postedAt": "2026-08-18T09:16:27.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -634,8 +634,8 @@
       },
       "postedAt": "2026-10-28T08:28:45.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -783,8 +783,8 @@
       },
       "postedAt": "2026-10-26T14:29:18.961Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -929,8 +929,8 @@
       },
       "postedAt": "2026-09-23T13:58:42.792Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1062,8 +1062,8 @@
       },
       "postedAt": "2026-12-10T11:07:26.000Z",
       "firstSeenAt": "2026-12-10T15:35:06.527Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-12-17T07:29:10.718Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1182,154 +1182,6 @@
       ]
     },
     {
-      "id": "gh-singlestore-8267309",
-      "keys": {
-        "ats": "greenhouse",
-        "board": "singlestore",
-        "atsId": "8267309",
-        "canonicalUrl": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
-        "reqId": "COG00073"
-      },
-      "company": "SingleStore",
-      "companyInfo": {
-        "hq": null,
-        "international": null,
-        "source": null
-      },
-      "title": "Support Engineer",
-      "normalizedTitle": "support engineer",
-      "jobFamily": "technical_support",
-      "employmentType": null,
-      "location": {
-        "raw": "India | Hyderabad, Telangana, India",
-        "remoteType": "unknown",
-        "region": "India",
-        "india": "verification_required",
-        "evidence": "India | Hyderabad, Telangana, India",
-        "evidenceSource": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
-        "reason": "India location listed, but the posting does not say the role is remote"
-      },
-      "postedAt": "2026-10-14T16:28:22.000Z",
-      "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
-      "lastModifiedAt": "2026-11-02T12:59:15.532Z",
-      "status": "active",
-      "consecutiveFailures": 0,
-      "descriptionFingerprint": "468cdd5bcb683c3f",
-      "techStack": [
-        "SQL / databases",
-        "Python / scripting",
-        "GCP / cloud",
-        "Logs / observability",
-        "Debugging / RCA",
-        "Technical documentation",
-        "Kubernetes",
-        "Linux administration"
-      ],
-      "yearsRequired": 4,
-      "compensation": {
-        "status": "unverified",
-        "currency": null,
-        "interval": null,
-        "min": null,
-        "max": null,
-        "annualMin": null,
-        "annualMax": null,
-        "inrMin": null,
-        "inrMax": null,
-        "fxRate": null,
-        "fxDate": null,
-        "components": {
-          "base": null,
-          "bonus": null,
-          "equity": null
-        },
-        "applicability": "unspecified",
-        "confidence": "none",
-        "evidence": null,
-        "sourceUrl": null,
-        "display": "Not disclosed — verify with recruiter"
-      },
-      "fit": {
-        "score": 70,
-        "category": "possible",
-        "breakdown": {
-          "technical": 16,
-          "devSupport": 18,
-          "experience": 20,
-          "industry": 6,
-          "customerFacing": 10
-        },
-        "matchedSkills": [
-          "Debugging / RCA",
-          "SQL / databases",
-          "Logs / observability",
-          "Python / scripting",
-          "GCP / cloud",
-          "Technical documentation"
-        ],
-        "strongestMatch": [
-          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
-          "Investigated database and query issues during production escalations",
-          "Root-caused production incidents from logs and traces"
-        ],
-        "missing": [
-          "Kubernetes",
-          "Linux administration"
-        ],
-        "concerns": [
-          "Shift / weekend / 24x7 coverage",
-          "On-call rotation"
-        ],
-        "whyFit": "Names 6 of your core skills (Debugging / RCA, SQL / databases, Logs / observability, Python / scripting, GCP / cloud) and the work centres on: Supports developers on a SaaS / developer platform; Investigates production issues with logs, traces, SQL or code; Reproduces bugs and works with product engineering.",
-        "worthApplying": "Domain overlap: Cloud / infrastructure SaaS. Lead with: Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering."
-      },
-      "feed": "location_check",
-      "feedReasons": [
-        "India location listed, but the posting does not say the role is remote"
-      ],
-      "officialUrl": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
-      "applyUrl": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
-      "discoverySources": [
-        "greenhouse:singlestore"
-      ],
-      "contacts": [],
-      "contactSearchLinks": [
-        {
-          "label": "Support / developer-support leaders",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22SingleStore%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
-        },
-        {
-          "label": "Technical recruiters",
-          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22SingleStore%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
-        },
-        {
-          "label": "Company team / about page",
-          "url": "https://www.google.com/search?q=%22SingleStore%22%20team%20OR%20leadership%20%22support%22"
-        }
-      ],
-      "notes": [],
-      "suppressed": false,
-      "repostOf": null,
-      "history": [
-        {
-          "at": "2026-11-02T12:59:15.532Z",
-          "type": "created",
-          "from": null,
-          "to": "active",
-          "reason": "Discovered on greenhouse:singlestore"
-        },
-        {
-          "at": "2026-11-02T13:08:18.718Z",
-          "type": "feed",
-          "from": "excluded",
-          "to": "location_check",
-          "reason": "India location listed, but the posting does not say the role is remote"
-        }
-      ]
-    },
-    {
       "id": "ab-supabase-1c066f98032c",
       "keys": {
         "ats": "ashby",
@@ -1359,8 +1211,8 @@
       },
       "postedAt": "2025-03-20T18:51:09.252Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1498,8 +1350,8 @@
       },
       "postedAt": "2026-07-31T19:04:49.027Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1646,8 +1498,8 @@
       },
       "postedAt": "2025-12-17T21:46:32.608Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1783,8 +1635,8 @@
       },
       "postedAt": "2025-02-05T16:40:51.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1926,8 +1778,8 @@
       },
       "postedAt": "2026-05-29T21:09:34.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2062,8 +1914,8 @@
       },
       "postedAt": "2026-12-16T10:43:24.000Z",
       "firstSeenAt": "2026-12-16T12:39:12.898Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-12-16T12:39:12.898Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2195,8 +2047,8 @@
       },
       "postedAt": "2026-11-10T20:12:39.000Z",
       "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-12-02T22:56:53.325Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2354,8 +2206,8 @@
       },
       "postedAt": "2026-11-05T14:57:26.000Z",
       "firstSeenAt": "2026-11-06T08:07:50.620Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-12-11T16:44:05.139Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2499,8 +2351,8 @@
       },
       "postedAt": "2026-01-07T08:41:18.000Z",
       "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-11T07:55:21.735Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2643,8 +2495,8 @@
       },
       "postedAt": "2025-07-14T16:50:15.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2782,8 +2634,8 @@
       },
       "postedAt": "2020-11-19T19:48:12.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2921,8 +2773,8 @@
       },
       "postedAt": "2025-02-10T09:37:24.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3067,8 +2919,8 @@
       },
       "postedAt": "2025-03-08T05:19:50.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3213,8 +3065,8 @@
       },
       "postedAt": "2026-11-02T15:48:03.000Z",
       "firstSeenAt": "2026-11-03T08:09:06.754Z",
-      "lastCheckedAt": "2026-12-22T07:41:43.417Z",
-      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
       "lastModifiedAt": "2026-11-12T08:33:49.337Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3941,6 +3793,161 @@
         },
         {
           "at": "2026-12-19T06:37:29.372Z",
+          "type": "status",
+          "from": "active",
+          "to": "closed",
+          "reason": "No longer listed on the official job board"
+        }
+      ]
+    },
+    {
+      "id": "gh-singlestore-8267309",
+      "keys": {
+        "ats": "greenhouse",
+        "board": "singlestore",
+        "atsId": "8267309",
+        "canonicalUrl": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
+        "reqId": "COG00073"
+      },
+      "company": "SingleStore",
+      "companyInfo": {
+        "hq": null,
+        "international": null,
+        "source": null
+      },
+      "title": "Support Engineer",
+      "normalizedTitle": "support engineer",
+      "jobFamily": "technical_support",
+      "employmentType": null,
+      "location": {
+        "raw": "India | Hyderabad, Telangana, India",
+        "remoteType": "unknown",
+        "region": "India",
+        "india": "verification_required",
+        "evidence": "India | Hyderabad, Telangana, India",
+        "evidenceSource": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
+        "reason": "India location listed, but the posting does not say the role is remote"
+      },
+      "postedAt": "2026-10-14T16:28:22.000Z",
+      "firstSeenAt": "2026-11-02T12:59:15.532Z",
+      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
+      "lastVerifiedAt": "2026-12-22T07:41:43.417Z",
+      "lastModifiedAt": "2026-12-23T07:30:28.192Z",
+      "status": "closed",
+      "consecutiveFailures": 0,
+      "descriptionFingerprint": "468cdd5bcb683c3f",
+      "techStack": [
+        "SQL / databases",
+        "Python / scripting",
+        "GCP / cloud",
+        "Logs / observability",
+        "Debugging / RCA",
+        "Technical documentation",
+        "Kubernetes",
+        "Linux administration"
+      ],
+      "yearsRequired": 4,
+      "compensation": {
+        "status": "unverified",
+        "currency": null,
+        "interval": null,
+        "min": null,
+        "max": null,
+        "annualMin": null,
+        "annualMax": null,
+        "inrMin": null,
+        "inrMax": null,
+        "fxRate": null,
+        "fxDate": null,
+        "components": {
+          "base": null,
+          "bonus": null,
+          "equity": null
+        },
+        "applicability": "unspecified",
+        "confidence": "none",
+        "evidence": null,
+        "sourceUrl": null,
+        "display": "Not disclosed — verify with recruiter"
+      },
+      "fit": {
+        "score": 70,
+        "category": "possible",
+        "breakdown": {
+          "technical": 16,
+          "devSupport": 18,
+          "experience": 20,
+          "industry": 6,
+          "customerFacing": 10
+        },
+        "matchedSkills": [
+          "Debugging / RCA",
+          "SQL / databases",
+          "Logs / observability",
+          "Python / scripting",
+          "GCP / cloud",
+          "Technical documentation"
+        ],
+        "strongestMatch": [
+          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
+          "Investigated database and query issues during production escalations",
+          "Root-caused production incidents from logs and traces"
+        ],
+        "missing": [
+          "Kubernetes",
+          "Linux administration"
+        ],
+        "concerns": [
+          "Shift / weekend / 24x7 coverage",
+          "On-call rotation"
+        ],
+        "whyFit": "Names 6 of your core skills (Debugging / RCA, SQL / databases, Logs / observability, Python / scripting, GCP / cloud) and the work centres on: Supports developers on a SaaS / developer platform; Investigates production issues with logs, traces, SQL or code; Reproduces bugs and works with product engineering.",
+        "worthApplying": "Domain overlap: Cloud / infrastructure SaaS. Lead with: Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering."
+      },
+      "feed": "location_check",
+      "feedReasons": [
+        "India location listed, but the posting does not say the role is remote"
+      ],
+      "officialUrl": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
+      "applyUrl": "https://job-boards.greenhouse.io/singlestore/jobs/8267309",
+      "discoverySources": [
+        "greenhouse:singlestore"
+      ],
+      "contacts": [],
+      "contactSearchLinks": [
+        {
+          "label": "Support / developer-support leaders",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22SingleStore%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
+        },
+        {
+          "label": "Technical recruiters",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22SingleStore%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
+        },
+        {
+          "label": "Company team / about page",
+          "url": "https://www.google.com/search?q=%22SingleStore%22%20team%20OR%20leadership%20%22support%22"
+        }
+      ],
+      "notes": [],
+      "suppressed": false,
+      "repostOf": null,
+      "history": [
+        {
+          "at": "2026-11-02T12:59:15.532Z",
+          "type": "created",
+          "from": null,
+          "to": "active",
+          "reason": "Discovered on greenhouse:singlestore"
+        },
+        {
+          "at": "2026-11-02T13:08:18.718Z",
+          "type": "feed",
+          "from": "excluded",
+          "to": "location_check",
+          "reason": "India location listed, but the posting does not say the role is remote"
+        },
+        {
+          "at": "2026-12-23T07:30:28.192Z",
           "type": "status",
           "from": "active",
           "to": "closed",
