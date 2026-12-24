@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T07:30:28.192Z",
+  "updatedAt": "2026-12-24T07:36:55.546Z",
   "jobs": [
     {
       "id": "ab-certifyos-30b2e837604a",
@@ -32,8 +32,8 @@
       },
       "postedAt": "2026-12-03T07:23:16.748Z",
       "firstSeenAt": "2026-12-11T16:44:05.139Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-12-11T16:44:05.139Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -171,8 +171,8 @@
       },
       "postedAt": "2026-12-02T01:50:39.000Z",
       "firstSeenAt": "2026-12-02T22:56:53.325Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-12-08T11:59:38.523Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -330,8 +330,8 @@
       },
       "postedAt": "2026-12-14T14:39:19.000Z",
       "firstSeenAt": "2026-12-14T15:57:33.447Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-12-14T15:57:33.447Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -453,6 +453,143 @@
       ]
     },
     {
+      "id": "gh-samsara-8438515",
+      "keys": {
+        "ats": "greenhouse",
+        "board": "samsara",
+        "atsId": "8438515",
+        "canonicalUrl": "https://job-boards.greenhouse.io/samsara/jobs/8438515",
+        "reqId": "JR12664"
+      },
+      "company": "Samsara",
+      "companyInfo": {
+        "hq": null,
+        "international": null,
+        "source": null
+      },
+      "title": "Product Support Engineer III",
+      "normalizedTitle": "product support engineer iii",
+      "jobFamily": "technical_support",
+      "employmentType": null,
+      "location": {
+        "raw": "Bengaluru - BLR2 | Bengaluru - BLR2",
+        "remoteType": "remote",
+        "region": "India",
+        "india": "eligible",
+        "evidence": "Bengaluru - BLR2 | Bengaluru - BLR2",
+        "evidenceSource": "https://www.samsara.com/company/careers/roles/8438515?gh_jid=8438515",
+        "reason": "Official location lists India and the role is remote"
+      },
+      "postedAt": "2026-12-23T08:52:57.000Z",
+      "firstSeenAt": "2026-12-24T07:36:55.546Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
+      "lastModifiedAt": "2026-12-24T07:36:55.546Z",
+      "status": "active",
+      "consecutiveFailures": 0,
+      "descriptionFingerprint": "6c36f1dd0c238de3",
+      "techStack": [
+        "REST APIs",
+        "SQL / databases",
+        "Python / scripting",
+        "Logs / observability",
+        "Debugging / RCA",
+        "AI / LLM support automation"
+      ],
+      "yearsRequired": 5,
+      "compensation": {
+        "status": "unverified",
+        "currency": null,
+        "interval": null,
+        "min": null,
+        "max": null,
+        "annualMin": null,
+        "annualMax": null,
+        "inrMin": null,
+        "inrMax": null,
+        "fxRate": null,
+        "fxDate": null,
+        "components": {
+          "base": null,
+          "bonus": null,
+          "equity": null
+        },
+        "applicability": "unspecified",
+        "confidence": "none",
+        "evidence": null,
+        "sourceUrl": null,
+        "display": "Not disclosed — verify with recruiter"
+      },
+      "fit": {
+        "score": 87,
+        "category": "strong",
+        "breakdown": {
+          "technical": 26,
+          "devSupport": 18,
+          "experience": 20,
+          "industry": 15,
+          "customerFacing": 8
+        },
+        "matchedSkills": [
+          "REST APIs",
+          "Debugging / RCA",
+          "SQL / databases",
+          "Logs / observability",
+          "AI / LLM support automation",
+          "Python / scripting"
+        ],
+        "strongestMatch": [
+          "Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API",
+          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
+          "Investigated database and query issues during production escalations"
+        ],
+        "missing": [],
+        "concerns": [
+          "Shift / weekend / 24x7 coverage",
+          "On-call rotation",
+          "Expects overlap with US hours"
+        ],
+        "whyFit": "Names 6 of your core skills (REST APIs, Debugging / RCA, SQL / databases, Logs / observability, AI / LLM support automation) and the work centres on: Supports developers on a SaaS / developer platform; Debugs APIs, SDKs, webhooks, integrations or auth; Investigates production issues with logs, traces, SQL or code.",
+        "worthApplying": "Senior-level title fits your escalation and mentoring experience. Domain overlap: AI platform, Cloud / infrastructure SaaS. Lead with: Debugged REST API integrations for FlutterFlow developers and built OpenLynk's public REST API."
+      },
+      "feed": "review",
+      "feedReasons": [
+        "India-eligible; pay not disclosed for India — verify with recruiter"
+      ],
+      "officialUrl": "https://www.samsara.com/company/careers/roles/8438515?gh_jid=8438515",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8438515?gh_jid=8438515",
+      "discoverySources": [
+        "greenhouse:samsara"
+      ],
+      "contacts": [],
+      "contactSearchLinks": [
+        {
+          "label": "Support / developer-support leaders",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Samsara%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
+        },
+        {
+          "label": "Technical recruiters",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Samsara%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
+        },
+        {
+          "label": "Company team / about page",
+          "url": "https://www.google.com/search?q=%22Samsara%22%20team%20OR%20leadership%20%22support%22"
+        }
+      ],
+      "notes": [],
+      "suppressed": false,
+      "repostOf": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:36:55.546Z",
+          "type": "created",
+          "from": null,
+          "to": "active",
+          "reason": "Discovered on greenhouse:samsara"
+        }
+      ]
+    },
+    {
       "id": "gh-gitlab-8692874002",
       "keys": {
         "ats": "greenhouse",
@@ -482,8 +619,8 @@
       },
       "postedAt": "2026-08-18T09:16:27.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -634,8 +771,8 @@
       },
       "postedAt": "2026-10-28T08:28:45.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -783,8 +920,8 @@
       },
       "postedAt": "2026-10-26T14:29:18.961Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -929,8 +1066,8 @@
       },
       "postedAt": "2026-09-23T13:58:42.792Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1033,6 +1170,146 @@
       ]
     },
     {
+      "id": "ab-render-c46d0ad1449d",
+      "keys": {
+        "ats": "ashby",
+        "board": "render",
+        "atsId": "b8f242d7-8043-4d2f-a38e-748c0b6f8613",
+        "canonicalUrl": "https://jobs.ashbyhq.com/render/b8f242d7-8043-4d2f-a38e-748c0b6f8613",
+        "reqId": null
+      },
+      "company": "Render",
+      "companyInfo": {
+        "hq": null,
+        "international": null,
+        "source": null
+      },
+      "title": "Senior Support Engineer",
+      "normalizedTitle": "senior support engineer",
+      "jobFamily": "technical_support",
+      "employmentType": "Full-Time",
+      "location": {
+        "raw": "APAC | Remote: Australia",
+        "remoteType": "remote",
+        "region": "APAC",
+        "india": "verification_required",
+        "evidence": "APAC | Remote: Australia",
+        "evidenceSource": "https://jobs.ashbyhq.com/render/b8f242d7-8043-4d2f-a38e-748c0b6f8613",
+        "reason": "APAC listing does not name India — confirm with recruiter"
+      },
+      "postedAt": "2026-12-23T19:29:26.917Z",
+      "firstSeenAt": "2026-12-24T07:36:55.546Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
+      "lastModifiedAt": "2026-12-24T07:36:55.546Z",
+      "status": "active",
+      "consecutiveFailures": 0,
+      "descriptionFingerprint": "ed437c0431646870",
+      "techStack": [
+        "Supabase / Postgres",
+        "Serverless / Cloud Functions",
+        "GCP / cloud",
+        "Logs / observability",
+        "Debugging / RCA",
+        "AI / LLM support automation",
+        "Technical documentation",
+        "Kubernetes",
+        "Networking (TCP/IP, DNS, TLS)"
+      ],
+      "yearsRequired": 5,
+      "compensation": {
+        "status": "unverified",
+        "currency": null,
+        "interval": null,
+        "min": null,
+        "max": null,
+        "annualMin": null,
+        "annualMax": null,
+        "inrMin": null,
+        "inrMax": null,
+        "fxRate": null,
+        "fxDate": null,
+        "components": {
+          "base": null,
+          "bonus": null,
+          "equity": null
+        },
+        "applicability": "unspecified",
+        "confidence": "none",
+        "evidence": null,
+        "sourceUrl": null,
+        "display": "Not disclosed — verify with recruiter"
+      },
+      "fit": {
+        "score": 85,
+        "category": "strong",
+        "breakdown": {
+          "technical": 22,
+          "devSupport": 18,
+          "experience": 20,
+          "industry": 15,
+          "customerFacing": 10
+        },
+        "matchedSkills": [
+          "Debugging / RCA",
+          "Supabase / Postgres",
+          "Serverless / Cloud Functions",
+          "Logs / observability",
+          "AI / LLM support automation",
+          "GCP / cloud",
+          "Technical documentation"
+        ],
+        "strongestMatch": [
+          "Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering",
+          "Debugged Supabase/Postgres integrations for FlutterFlow customers",
+          "Debugged Cloud Functions deployments and runtime errors"
+        ],
+        "missing": [
+          "Kubernetes",
+          "Networking (TCP/IP, DNS, TLS)"
+        ],
+        "concerns": [],
+        "whyFit": "Names 7 of your core skills (Debugging / RCA, Supabase / Postgres, Serverless / Cloud Functions, Logs / observability, AI / LLM support automation) and the work centres on: Supports developers on a SaaS / developer platform; Investigates production issues with logs, traces, SQL or code; Reproduces bugs and works with product engineering.",
+        "worthApplying": "Senior-level title fits your escalation and mentoring experience. Domain overlap: Developer platform / devtools, Backend-as-a-service / databases. Lead with: Root cause analysis on enterprise escalations; drove 30+ product fixes with engineering."
+      },
+      "feed": "location_check",
+      "feedReasons": [
+        "APAC listing does not name India — confirm with recruiter"
+      ],
+      "officialUrl": "https://jobs.ashbyhq.com/render/b8f242d7-8043-4d2f-a38e-748c0b6f8613",
+      "applyUrl": "https://jobs.ashbyhq.com/render/b8f242d7-8043-4d2f-a38e-748c0b6f8613/application",
+      "discoverySources": [
+        "ashby:render"
+      ],
+      "contacts": [],
+      "contactSearchLinks": [
+        {
+          "label": "Support / developer-support leaders",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Render%22%20(%22support%20engineering%20manager%22%20OR%20%22head%20of%20support%22%20OR%20%22director%20of%20support%22%20OR%20%22developer%20support%22%20OR%20%22customer%20engineering%20manager%22)"
+        },
+        {
+          "label": "Technical recruiters",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin%20%22Render%22%20(%22technical%20recruiter%22%20OR%20%22talent%20acquisition%22%20OR%20%22recruiting%22)%20(engineering%20OR%20technical)"
+        },
+        {
+          "label": "Company team / about page",
+          "url": "https://www.google.com/search?q=%22Render%22%20team%20OR%20leadership%20%22support%22"
+        }
+      ],
+      "notes": [],
+      "suppressed": false,
+      "repostOf": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:36:55.546Z",
+          "type": "created",
+          "from": null,
+          "to": "active",
+          "reason": "Discovered on ashby:render"
+        }
+      ]
+    },
+    {
       "id": "gh-telnyx54-8229493003",
       "keys": {
         "ats": "greenhouse",
@@ -1062,8 +1339,8 @@
       },
       "postedAt": "2026-12-10T11:07:26.000Z",
       "firstSeenAt": "2026-12-10T15:35:06.527Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-12-17T07:29:10.718Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1211,8 +1488,8 @@
       },
       "postedAt": "2025-03-20T18:51:09.252Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1350,8 +1627,8 @@
       },
       "postedAt": "2026-07-31T19:04:49.027Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-05T08:03:49.769Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1498,8 +1775,8 @@
       },
       "postedAt": "2025-12-17T21:46:32.608Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1635,8 +1912,8 @@
       },
       "postedAt": "2025-02-05T16:40:51.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1778,8 +2055,8 @@
       },
       "postedAt": "2026-05-29T21:09:34.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -1914,8 +2191,8 @@
       },
       "postedAt": "2026-12-16T10:43:24.000Z",
       "firstSeenAt": "2026-12-16T12:39:12.898Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-12-16T12:39:12.898Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2047,8 +2324,8 @@
       },
       "postedAt": "2026-11-10T20:12:39.000Z",
       "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-12-02T22:56:53.325Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2206,8 +2483,8 @@
       },
       "postedAt": "2026-11-05T14:57:26.000Z",
       "firstSeenAt": "2026-11-06T08:07:50.620Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-12-11T16:44:05.139Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2351,8 +2628,8 @@
       },
       "postedAt": "2026-01-07T08:41:18.000Z",
       "firstSeenAt": "2026-11-11T07:55:21.735Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-11T07:55:21.735Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2495,8 +2772,8 @@
       },
       "postedAt": "2025-07-14T16:50:15.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2634,8 +2911,8 @@
       },
       "postedAt": "2020-11-19T19:48:12.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2773,8 +3050,8 @@
       },
       "postedAt": "2025-02-10T09:37:24.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -2919,8 +3196,8 @@
       },
       "postedAt": "2025-03-08T05:19:50.000Z",
       "firstSeenAt": "2026-11-02T12:59:15.532Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-02T12:59:15.532Z",
       "status": "active",
       "consecutiveFailures": 0,
@@ -3065,8 +3342,8 @@
       },
       "postedAt": "2026-11-02T15:48:03.000Z",
       "firstSeenAt": "2026-11-03T08:09:06.754Z",
-      "lastCheckedAt": "2026-12-23T07:30:28.192Z",
-      "lastVerifiedAt": "2026-12-23T07:30:28.192Z",
+      "lastCheckedAt": "2026-12-24T07:36:55.546Z",
+      "lastVerifiedAt": "2026-12-24T07:36:55.546Z",
       "lastModifiedAt": "2026-11-12T08:33:49.337Z",
       "status": "active",
       "consecutiveFailures": 0,
